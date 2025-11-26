@@ -1,0 +1,5 @@
+{
+  "name": "RetroRide Customizer",
+  "description": "Customize classic cars using AI. Upload a photo of a car and use text prompts to modify it, change colors, add backgrounds, or apply retro styles using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
